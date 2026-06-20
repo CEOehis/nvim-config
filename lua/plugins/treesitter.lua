@@ -14,6 +14,7 @@ return {
       ensure_installed = {
         "lua",
         "vim",
+        "diff", -- needed by code actions. I wonder why it stopped working without this
         -- add more arguments for adding more treesitter parsers
       },
     },
