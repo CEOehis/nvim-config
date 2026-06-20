@@ -61,16 +61,6 @@ return {
   --   end,
   -- },
   {
-    "onsails/lspkind.nvim",
-    optional = true,
-    -- Adds icon for Codeium using lspkind: Original "", but I prefer the octocat
-    opts = function(_, opts)
-      opts.symbol_map.Codeium = ""
-      opts.maxwidth = 50
-      opts.ellipsis_char = "..."
-    end,
-  },
-  {
     "Decodetalkers/csharpls-extended-lsp.nvim",
     dependencies = {
       {
