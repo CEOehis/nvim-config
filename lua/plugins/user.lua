@@ -70,4 +70,25 @@ return {
       opts.ellipsis_char = "..."
     end,
   },
+  {
+    "Decodetalkers/csharpls-extended-lsp.nvim",
+    dependencies = {
+      {
+        "AstroNvim/astrolsp",
+        opts = {
+          config = {
+            csharp_ls = {
+              cmd = function(dispatchers, config)
+                return vim.lsp.rpc.start({ "csharp-ls", "--features", "metadata-uris" }, dispatchers, {
+                  cwd = config.cmd_cwd or config.root_dir,
+                  env = config.cmd_env,
+                  detached = config.detached,
+                })
+              end,
+            },
+          },
+        },
+      },
+    },
+  },
 }
