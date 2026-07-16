@@ -12,6 +12,7 @@ return {
         "lua-language-server",
 
         -- install formatters/linters
+        "codebook", -- spell check
         "stylua",
 
         -- install debuggers
